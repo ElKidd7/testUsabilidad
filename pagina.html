@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <!-- Viewport: esencial para que se vea bien en Android e iOS -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Página de ejemplo simple, responsive y multi-navegador">
+  <title>Mi Página Simple</title>
+  <style>
+    /* Reset básico compatible con todos los navegadores */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      -webkit-box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%; /* evita que iOS agrande el texto solo */
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                   "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      color: #222;
+      background-color: #f5f6fa;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      background-color: #2c3e50;
+      color: #ffffff;
+      padding: 20px 16px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      font-size: 1rem;
+      opacity: 0.85;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 24px 16px;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    .card h2 {
+      color: #2c3e50;
+      margin-bottom: 10px;
+      font-size: 1.3rem;
+    }
+
+    .grid {
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: flex;
+      -webkit-flex-wrap: wrap;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .grid .item {
+      -webkit-box-flex: 1;
+      -webkit-flex: 1 1 240px;
+      flex: 1 1 240px;
+      background-color: #ecf0f1;
+      border-radius: 8px;
+      padding: 16px;
+      text-align: center;
+    }
+
+    button {
+      display: inline-block;
+      background-color: #2980b9;
+      color: #fff;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 6px;
+      font-size: 1rem;
+      cursor: pointer;
+      -webkit-appearance: none;
+      appearance: none;
+      touch-action: manipulation; /* respuesta más rápida en táctil */
+    }
+
+    button:hover,
+    button:focus {
+      background-color: #1f6690;
+    }
+
+    button:active {
+      transform: scale(0.98);
+    }
+
+    footer {
+      text-align: center;
+      padding: 16px;
+      font-size: 0.85rem;
+      color: #666;
+    }
+
+    /* Responsive: ajustes para pantallas pequeñas (móviles) */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.4rem;
+      }
+
+      .card h2 {
+        font-size: 1.1rem;
+      }
+
+      main {
+        padding: 16px 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mi Página Simple</h1>
+    <p>Compatible con navegadores de escritorio y móviles</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Sobre esta página</h2>
+      <p>
+        Esta es una página de ejemplo construida solo con HTML y CSS estándar,
+        pensada para funcionar correctamente en Chrome, Firefox, Safari y Edge,
+        tanto en computadoras como en dispositivos Android e iOS.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Características</h2>
+      <div class="grid">
+        <div class="item">
+          <strong>Responsive</strong>
+          <p>Se adapta a cualquier tamaño de pantalla</p>
+        </div>
+        <div class="item">
+          <strong>Multi-navegador</strong>
+          <p>CSS estándar, sin dependencias experimentales</p>
+        </div>
+        <div class="item">
+          <strong>Táctil</strong>
+          <p>Botones y elementos optimizados para dedos</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Prueba de interacción</h2>
+      <p style="margin-bottom: 12px;">Este botón funciona igual en cualquier navegador o dispositivo:</p>
+      <button onclick="document.getElementById('mensaje').textContent = '¡Funciona correctamente!'">
+        Presionar aquí
+      </button>
+      <p id="mensaje" style="margin-top: 12px; font-weight: bold; color: #2980b9;"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Mi Página Simple. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
